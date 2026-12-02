@@ -1,0 +1,522 @@
+.section_1>div {
+  padding: 10px 0px;
+}
+
+.section_1 .intro {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  padding: 10px 30px;
+  width: 100%;
+  flex-wrap: wrap;
+  row-gap: 20px;
+}
+
+.hero_img {
+  width: 100%;
+  height: 1000px;
+  background-image: url('../assets/hero_img.jpg');
+  background-size: cover;
+}
+
+/* .heroImg {
+  width: 100%;
+  height: 1000px;
+} */
+
+.section_2 {
+  height: 1024px;
+}
+
+.section_2>div {
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  padding: 50px;
+  gap: 50px;
+  height: 100%;
+}
+
+.section_2 .intro {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: start;
+  /* width: min(772px, 100%); */
+  width: 100%;
+  height: 100%;
+}
+
+.section_2 img {
+  /* width: 500px; */
+  width: 100%;
+  height: 459px;
+  object-fit: cover;
+  border-radius: 50px;
+}
+
+.section_2 .event_types {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: start;
+  width: min(550px, 100%);
+  padding-top: 100px;
+  gap: 10px;
+}
+
+.event_list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.event_list>div {
+  display: flex;
+  padding: 9px 15px;
+  /* width: 150px; */
+  border: solid 2px black;
+  border-radius: 100px;
+}
+
+.section_3 {
+  height: 1024px;
+}
+
+.section_3>div {
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  padding: 50px;
+  gap: 50px;
+  background-color: var(--bckgrnd);
+  height: 100%;
+  color: white;
+}
+
+.section_3 .intro {
+  display: flex;
+  flex-direction: column;
+  /* justify-content: space-between; */
+  width: 100%;
+  gap: 40px;
+}
+
+.credentials {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  /* align-items: end; */
+  gap: 20px;
+  width: 100%;
+  height: 100%;
+}
+
+.credentials>div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+  flex-wrap: wrap;
+}
+
+.credential {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: start;
+  /* width: clamp(300px, 100%, 400px); */
+  width: min(280px, 100%);
+  height: 250px;
+  padding: 30px;
+  background-color: white;
+  color: black;
+  border-radius: 20px;
+}
+
+.section_4 {
+  height: 1100px;
+}
+
+.section_4>div {
+  display: flex;
+  flex-direction: column;
+  /* justify-content: center;
+  align-items: center; */
+  padding: 50px 0px;
+  gap: 50px;
+  height: fit-content;
+}
+
+.section_4 .intro {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  /* gap: 20px; */
+  padding: 0px 50px;
+  width: 100%;
+  flex-wrap: wrap;
+  row-gap: 20px;
+}
+
+.section_4 h2 {
+  width: min(650px, 100%);
+  /* gap: 20px; */
+}
+
+.images {
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  overflow-x: scroll;
+  /* overflow-x: auto; */
+  gap: 50px;
+  width: 100%;
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+}
+
+.images::-webkit-scrollbar {
+  display: none;
+}
+
+.images::scroll-button(right) {
+  content: "Right";
+  border: none;
+  background-color: transparent;
+}
+
+.inages::scroll-button(left) {
+  content: "Left";
+  border: none;
+  background-color: transparent;
+}
+
+.images::scroll-button(right),
+.images::scroll-button(left):hover {
+  cursor: pointer;
+}
+
+.large {
+  width: min(750px, 100%);
+  height: 700px;
+  /* height: 100%; */
+  border-radius: 40px;
+  scroll-snap-align: center;
+  flex-shrink: 0;
+}
+
+.large_img1 {
+  background-image: url('../assets/couple.jpg');
+  background-size: cover;
+}
+
+.large_img2 {
+  background-image: url('../assets/FormatFactoryIMG_7863.jpg');
+  background-size: cover;
+}
+
+.large_img3 {
+  background-image: url('../assets/graduation.jpg');
+  background-size: cover;
+}
+
+.section_5 {
+  height: fit-content;
+}
+
+.section_5>div {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  /* padding: 50px; */
+  align-items: center;
+}
+
+.reviews {
+  display: flex;
+  justify-content: center;
+  overflow-x: scroll;
+  gap: 50px;
+  width: 100%;
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+}
+
+.reviews::-webkit-scrollbar {
+  display: none;
+}
+
+.reviews::scroll-button(right) {
+  content: "Right";
+  border: none;
+  background-color: transparent;
+}
+
+.reviews::scroll-button(left) {
+  content: "Left";
+  border: none;
+  background-color: transparent;
+}
+
+.reviews::scroll-button(right),
+.reviews::scroll-button(left):hover {
+  cursor: pointer;
+}
+
+.reviews>div {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  color: white;
+  padding: 50px;
+  width: min(750px, 100%);
+  height: 450px;
+  text-align: center;
+  border-radius: 30px;
+  flex-shrink: 0;
+  scroll-snap-align: center;
+  /* this was what i needed, revise flex props? */
+}
+
+.review {
+  background-color: var(--primary-clr);
+}
+
+.review1 {
+  background-color: black;
+}
+
+.directions {
+  gap: 20px;
+  display: none;
+}
+
+.directions>div {
+  width: fit-content;
+  padding: 15px 30px;
+  background-color: var(--primary-clr);
+  color: white;
+  border-radius: 100px;
+}
+
+.section_6>div {
+  display: flex;
+  /* width: 100%; */
+  padding: 50px;
+  gap: 40px;
+  flex-direction: column;
+  /* align-items: center; */
+}
+
+.section_6 h2 {
+  width: min(775px, 100%);
+}
+
+.shoot_categories {
+  display: flex;
+  /* color: white; */
+  gap: 40px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.shoot_categories>div {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  border-radius: 40px;
+  gap: 5px;
+  width: min(600px, 100%);
+  height: 682px;
+  padding: 30px;
+  /* overflow: hidden; */
+  color: white;
+  cursor: pointer;
+}
+
+.studio {
+  background-image: url("../assets/studio_shoots.jpg");
+  background-size: cover;
+  transition: background-size 1s ease;
+}
+
+.studio:hover {
+  background-size: 115%;
+}
+
+/* .studio::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("../assets/studio_shoots.jpg");
+   background-position: center; 
+background-size: cover;
+transition: transform 0.4s ease;
+z-index: -1; 
+ Keeps the background behind any text inside the div 
+ } 
+
+ .studio:hover::before {
+  transform: scale(1.1);
+} 
+
+*/
+
+.in_person {
+  background-image: url("../assets/in_person_shoots.jpg");
+  background-size: cover;
+  transition: background-size 1s ease;
+}
+
+.in_person:hover {
+  background-size: 115%;
+}
+
+.div_link {
+  display: flex;
+  justify-content: center;
+}
+
+.section_7 {
+  height: 1024px;
+}
+
+.section_7>div {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+  padding: 50px;
+}
+
+.img_mems {
+  display: flex;
+  width: 100%;
+  gap: 80px;
+  flex-wrap: wrap;
+  height: fit-content;
+}
+
+.img_mems img {
+  width: min(500px, 100%);
+  height: 450px;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 20px;
+}
+
+.img_mems>div {
+  width: 100%;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  height: fit-content;
+  gap: 10px;
+}
+
+.section_8 {
+  height: 100vh;
+}
+
+.section_8>div {
+  height: 100%;
+  padding: 50px;
+  gap: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.section_8 .intro {
+  background-color: var(--primary-clr);
+  padding: 50px;
+  color: white;
+  border-radius: 50px;
+  text-align: center;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+@media (max-width:800px) {
+  .section_1 .intro {
+    padding: 30px;
+  }
+
+  .section_2>div {
+    flex-direction: column;
+  }
+
+  .section_2 .intro {
+    height: fit-content;
+    gap: 50px;
+  }
+
+  .section_2 .event_types {
+    padding: 0px;
+  }
+
+  .section_3>div {
+    flex-direction: column;
+  }
+
+  .img_mems {
+    gap: 50px;
+  }
+
+  .img_mems>div {
+    height: fit-content;
+    padding: 0px;
+  }
+
+  .section_8 {
+    display: flex;
+    align-items: center;
+  }
+
+  .section_8>div {
+    height: fit-content;
+  }
+
+  .section_8 .intro {
+    padding: 20px;
+    /* height: 100%; */
+  }
+
+  /* .credentials>div {
+    flex-direction: column;
+  } */
+}
+
+@media (max-width:500px) {
+  .section_2>div {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .section_3>div {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .section_6>div {
+    padding: 20px;
+  }
+
+  .section_7>div {
+    padding: 20px;
+  }
+
+  .section_8>div {
+    padding: 20px;
+  }
+
+  /* .credentials>div {
+    flex-direction: column;
+  } */
+}
